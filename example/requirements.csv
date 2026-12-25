@@ -1,0 +1,6 @@
+id,need,safety,text
+REQ-1,NEED-1,yes,Charging stops above 45 °C.
+REQ-2,NEED-1,yes,Charging stops if the temperature sensor fails.
+REQ-3,NEED-1,no,Charging starts again only below 40 °C.
+REQ-4,NEED-2,no,The warning lamp is on while charging is stopped.
+REQ-5,NEED-2,no,The reason for the last stop is stored.
